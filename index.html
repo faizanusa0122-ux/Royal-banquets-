@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Royal Events - Wedding, birthday, anniversary and corporate event planning in Lucknow.">
+  <title>Royal Events | Make Every Moment Special</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="#home">ROYAL<span> EVENTS</span></a>
+  <button class="menu" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+  <nav id="nav">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#services">Events</a>
+    <a href="#packages">Packages</a><a href="#booking">Booking</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="gold">WELCOME TO ROYAL EVENTS</p>
+    <h1>We Make Your<br><span>Dream Events</span></h1>
+    <p>Beautiful celebrations, unforgettable memories. Your dream event, our responsibility.</p>
+    <a href="#booking" class="btn">Plan Your Event</a>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <p class="gold">WHO WE ARE</p><h2>About <span>Our Company</span></h2>
+  <p>Royal Events makes every celebration special. We organize weddings, birthdays, anniversaries, engagements and corporate events with creativity and professional planning.</p>
+</section>
+
+<section id="services" class="section dark">
+  <p class="gold">WHAT WE DO</p><h2>Our <span>Events</span></h2>
+  <div class="cards">
+    <div class="card"><h3>💍 Wedding</h3><p>Beautiful wedding planning and decoration.</p></div>
+    <div class="card"><h3>🎂 Birthday</h3><p>Memorable birthday celebrations.</p></div>
+    <div class="card"><h3>❤️ Anniversary</h3><p>Romantic anniversary celebrations.</p></div>
+    <div class="card"><h3>💐 Engagement</h3><p>Elegant ring ceremony arrangements.</p></div>
+    <div class="card"><h3>🎉 Reception</h3><p>Grand reception arrangements.</p></div>
+    <div class="card"><h3>👶 Baby Shower</h3><p>Beautiful baby shower celebrations.</p></div>
+    <div class="card"><h3>🏢 Corporate</h3><p>Professional business events.</p></div>
+    <div class="card"><h3>🎊 Other Parties</h3><p>Customized celebrations for every occasion.</p></div>
+  </div>
+</section>
+
+<section id="packages" class="section">
+  <p class="gold">CHOOSE YOUR STYLE</p><h2>Our <span>Packages</span></h2>
+  <div class="cards">
+    <div class="card package"><h3>Basic</h3><h2>₹5,000+</h2><p>Essential decoration</p><p>Basic arrangements</p><p>Budget friendly</p></div>
+    <div class="card package"><h3>Standard</h3><h2>₹10,000+</h2><p>Premium decoration</p><p>Better arrangements</p><p>More customization</p></div>
+    <div class="card package"><h3>Premium</h3><h2>₹20,000+</h2><p>Luxury decoration</p><p>Special arrangements</p><p>Complete customization</p></div>
+  </div>
+  <p class="note">Starting prices are indicative. Final prices depend on event requirements, venue and guest count.</p>
+</section>
+
+<section id="booking" class="section dark">
+  <p class="gold">CREATE YOUR CELEBRATION</p><h2>Customize Your <span>Event</span></h2>
+  <form id="bookingForm">
+    <label for="customer">Your Name</label><input id="customer" type="text" placeholder="Enter your name" required>
+    <label for="mobile">Mobile Number</label><input id="mobile" type="tel" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+    <label for="event">Select Event</label>
+    <select id="event"><option>Wedding</option><option>Birthday Party</option><option>Anniversary</option><option>Engagement</option><option>Reception</option><option>Baby Shower</option><option>Corporate Event</option><option>Other Party</option></select>
+    <label for="date">Event Date</label><input id="date" type="date" required>
+    <label for="location">Event Location</label><input id="location" type="text" placeholder="Enter event location" required>
+    <label for="guests">Number of Guests</label><input id="guests" type="number" min="1" value="100" required>
+    <label for="package">Select Package</label>
+    <select id="package"><option value="5000">Basic - ₹5,000</option><option value="10000" selected>Standard - ₹10,000</option><option value="20000">Premium - ₹20,000</option></select>
+    <label for="food">Select Food Package</label>
+    <select id="food"><option value="0">No Food</option><option value="250">Basic Veg - ₹250/person</option><option value="400" selected>Standard Veg - ₹400/person</option><option value="600">Premium Veg - ₹600/person</option><option value="550">Non-Veg - ₹550/person</option><option value="800">Premium Non-Veg - ₹800/person</option></select>
+    <label>Additional Food Options</label>
+    <div class="options">
+      <label><input type="checkbox" class="extra" value="100"> Snacks &amp; Starters (+₹100/person)</label>
+      <label><input type="checkbox" class="extra" value="100"> Desserts (+₹100/person)</label>
+      <label><input type="checkbox" class="extra" value="50"> Drinks (+₹50/person)</label>
+    </div>
+    <label>Extra Services</label>
+    <div class="options">
+      <label><input type="checkbox" class="service" value="5000"> Photography - ₹5,000</label>
+      <label><input type="checkbox" class="service" value="4000"> DJ &amp; Music - ₹4,000</label>
+      <label><input type="checkbox" class="service" value="3000"> Flower Decoration - ₹3,000</label>
+      <label><input type="checkbox" class="service" value="2500"> Special Lighting - ₹2,500</label>
+    </div>
+    <label for="message">Special Requirements</label><textarea id="message" placeholder="Tell us what you want for your event"></textarea>
+    <div class="total"><p>Estimated Total Price</p><h2 id="total">₹50,000</h2><small>Final quotation will be confirmed by our team.</small></div>
+    <button class="btn submit" type="submit">Send Booking Enquiry on WhatsApp</button>
+  </form>
+</section>
+
+<section id="contact" class="section">
+  <p class="gold">GET IN TOUCH</p><h2>Contact <span>Us</span></h2>
+  <p><strong>Contact Person:</strong> Faizan Khan</p>
+  <p><strong>Phone / WhatsApp:</strong> <a class="phone" href="tel:+919235213422">+91 92352 13422</a></p>
+  <p>📍 Lucknow, Uttar Pradesh, India</p>
+  <a href="#booking" class="btn">Send Enquiry</a>
+</section>
+
+<footer><h3>ROYAL EVENTS</h3><p>Making Every Celebration Special ❤️</p><p>Contact: Faizan Khan · +91 92352 13422</p><p>© 2026 Royal Events. All Rights Reserved.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
